@@ -1,18 +1,24 @@
 # Mitchell Quinn
 
-**Software Engineer · Automation, Controls & Verification · Virtual Commissioning**
+**Software Engineer · Systems Integration · Verification · Applied Machine Learning**
 
-Software engineer with 10+ years of experience building production systems, asynchronous services, TCP/IP integrations, validation tooling, and SLA-sensitive client platforms.
+Software engineer with 15+ years of experience building production systems, asynchronous services, TCP/IP integrations, validation tooling, and SLA-sensitive client platforms.
 
-**I’m increasingly interested in where digital systems interact with the physical world** — controls software, robotics, virtual commissioning, industrial integration, perception, and the engineering needed to verify that real systems behave as intended.
+A recurring characteristic of my engineering career has been the ability to enter unfamiliar technical domains, acquire the knowledge necessary to work effectively within them, and apply and extend my existing engineering capabilities.
 
-My current work applies a production-software background to automation and physical-system engineering: explicit interfaces, deterministic behaviour, fault handling, reproducible builds, commissioning-style testing, traceable evidence, and careful distinction between what a system is intended to do and what has actually been demonstrated.
-
-> Build the system. Define the contract. Automate the checks. Preserve the evidence. Inspect the failure. Improve the next run.
+The projects presented here span mathematics, signal processing, machine learning, computer vision and industrial control systems. Although their subject matter varies considerably, each provides evidence of my capacity to develop competence in new areas, tackle unfamiliar problems and critically evaluate the results of my work.
 
 ---
 
-## Start here
+## Background
+
+Across my 15+ years of professional software engineering, my work has included high-volume asynchronous processing systems, TCP/IP services, invoicing and payment platforms, data workflows, database and migration tooling, automated UI testing, custom client software, systems integration and operational support. I have also undertaken cross-disciplinary R&D work involving imaging, chemistry and mechanical-engineering environments.
+
+After a career break, I returned to sustained technical work through independent engineering and R&D projects.
+
+---
+
+## Selected engineering projects
 
 ### Virtual Commissioning — PLC-Controlled Weight Sorting Cell
 
@@ -33,11 +39,11 @@ The project includes:
 * reproducible build and validation tooling
 * commissioning-style FAT execution and evidence capture
 
+The integration and validation work addresses system ownership boundaries, fault handling and recovery as well as nominal machine behaviour.
+
 Current validation includes **217 managed tests**, Unity Edit/Play Mode test suites, Windows player validation and an offline CODESYS compile with zero errors and warnings.
 
 A 16-case FAT records **12 operator-observed passes**, with the remaining blocked, partial or pending cases retained explicitly rather than treated as completed acceptance.
-
-**Evidence of:** controls-software thinking, PLC/plant integration, virtual commissioning, industrial communications, system ownership boundaries, failure recovery, acceptance testing and engineering evidence discipline.
 
 ---
 
@@ -58,9 +64,7 @@ The project spans:
 * compatibility checks and trace capture
 * incident-style failure analysis
 
-The interesting part is not simply the model result. The project follows the system from synthetic validation into composed live inference and investigates what degrades when camera alignment, localisation, foreground extraction and representation construction become part of the runtime.
-
-**Evidence of:** perception engineering, simulation-to-runtime integration, calibration, experimental design, diagnostic tooling and bounded evaluation.
+The evaluation follows the system from synthetic validation into composed live inference, using diagnostic tooling to investigate what degrades when camera alignment, localisation, foreground extraction and representation construction become part of the runtime.
 
 ---
 
@@ -70,15 +74,13 @@ The interesting part is not simply the model result. The project follows the sys
 
 An end-to-end machine-pump anomaly-detection project using custom spectral representations and a compact 2D CNN.
 
-The initial validation result reached **94.79% accuracy / 0.9926 ROC AUC**, while a stricter unseen-machine holdout exposed a significant cross-unit generalisation gap.
+The best tracked random clip-split run reached **94.79% clip accuracy (ROC AUC 0.9926)**. The two unseen-unit runs reached **61.86% and 64.71% clip accuracy**.
 
-That gap is part of the project rather than something hidden by the headline metric.
-
-**Evidence of:** signal processing, applied ML, evaluation design and investigation of generalisation failure.
+The investigation distinguishes the demonstrated in-distribution performance from the unresolved challenge of generalising to unseen hardware.
 
 ---
 
-## Other engineering and R&D work
+## Further engineering and R&D work
 
 ### ClaimLint
 
@@ -104,13 +106,13 @@ An evidence-bounded repository-analysis workflow for producing reviewable techni
 
 Independent numerical-representation research investigating how information can be preserved when clipping, saturation, floors and singularities collapse distinguishable computational states.
 
-The work resulted in a formal treatment, reference implementation and case studies. I ultimately concluded that the approach did not demonstrate sufficient practical advantage over existing engineering methods and closed the investigation on that basis.
+The work resulted in a formal treatment, reference implementation and case studies. I concluded that the results did not demonstrate sufficient practical advantage over existing engineering methods to warrant further development and closed the investigation on that basis.
 
 ---
 
 ## Engineering through-line
 
-The domains vary, but the recurring engineering concerns are remarkably consistent:
+Across these domains, my work emphasises:
 
 * clear ownership and system boundaries
 * explicit communications and data contracts
@@ -123,13 +125,15 @@ The domains vary, but the recurring engineering concerns are remarkably consiste
 * recovery after partial failure or uncertain execution
 * honest recording of unresolved limitations
 
-I am particularly drawn to systems where software does not merely manipulate information but **causes, measures or constrains behaviour in the physical world**.
+This includes distinguishing what a system is intended to do from what has actually been demonstrated.
+
+> Build the system. Define the contract. Automate the checks. Preserve the evidence. Inspect the failure. Improve the next run.
 
 ---
 
-## Current focus
+## Current engineering interests
 
-I am extending this work into **ROS 2, robot manipulation and commissioning-style acceptance testing**, with particular interest in robotics, automation, controls software, system integration, verification and remote-handling environments.
+I am particularly drawn to systems where software does not merely manipulate information but **causes, measures or constrains behaviour in the physical world**. This interest includes robotics, automation, controls software, perception, industrial integration, verification and remote-handling environments. I am extending my recent work in this area into **ROS 2, robot manipulation and commissioning-style acceptance testing**.
 
 The goal is not simply to make a robot complete a nominal task. I am interested in what happens when sensors disagree, communications go stale, execution is interrupted, state becomes uncertain, or the system has to demonstrate that it is safe and ready to continue.
 
@@ -137,31 +141,21 @@ The goal is not simply to make a robot complete a nominal task. I am interested 
 
 ## Technical areas
 
-**Automation and controls**
-CODESYS · IEC 61131-3 Structured Text · Modbus TCP · machine sequencing · modes · permissives · interlocks · fault/reset/rearm behaviour · cyclic I/O · process images · HMI contracts · virtual commissioning · fault injection · FAT-style testing
-
-**Software engineering**
+**Software engineering**  
 C# · .NET · Python · SQL · JavaScript · asynchronous and multithreaded services · TCP/IP · ASP.NET/MVC · SQL Server · automated testing · CLI tooling · Git · Linux · Windows · technical documentation
 
-**Simulation and physical-system integration**
-Unity · deterministic plant simulation · sensor/actuator modelling · synthetic data · runtime diagnostics · structured traces · reproducible engineering environments
-
-**Perception and applied ML**
+**Perception and applied ML**  
 PyTorch · OpenCV · NumPy · pandas · CNNs · monocular geometry · camera calibration · synthetic-data generation · signal processing · evaluation design · generalisation testing
 
----
+**Simulation and physical-system integration**  
+Unity · deterministic plant simulation · sensor/actuator modelling · synthetic data · runtime diagnostics · structured traces · reproducible engineering environments
 
-## Background
-
-I have more than a decade of professional software-engineering experience across production systems, services, data workflows, client-facing platforms, systems integration and operational support.
-
-Earlier work includes high-volume asynchronous processing systems, TCP/IP services, invoicing and payment platforms, database and migration tooling, automated UI testing, custom client software, and cross-disciplinary R&D work involving imaging, chemistry and mechanical-engineering environments.
-
-After a career break, I returned to sustained technical work through independent engineering and R&D projects. The current portfolio is the result of that return and increasingly reflects the direction I want to continue in: **software engineering applied to automation and physical systems**.
+**Automation and controls**  
+CODESYS · IEC 61131-3 Structured Text · Modbus TCP · machine sequencing · modes · permissives · interlocks · fault/reset/rearm behaviour · cyclic I/O · process images · HMI contracts · virtual commissioning · fault injection · FAT-style testing
 
 ---
 
 ## Contact
 
-**Email:** [mitchell.quinn@starcroft.net](mailto:mitchell.quinn@starcroft.net)
+**Email:** [mitchell.quinn@starcroft.net](mailto:mitchell.quinn@starcroft.net)  
 **GitHub:** [github.com/MitchellQuinn](https://github.com/MitchellQuinn)
